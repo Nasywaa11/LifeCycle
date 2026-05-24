@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="BiruBaltik">#1e6091</color>
+    <color name="BiruBondi">#168aad</color>
+    <color name="WillowGreen">#99d98c</color>
+    <color name="BiruKehijauanTropis">#34a0a4</color>
+</resources>
